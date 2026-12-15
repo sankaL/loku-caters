@@ -7,7 +7,7 @@ Single-page pre-order app for Loku Caters (authentic Sri Lankan Lamprais).
 - **Backend**: FastAPI + SQLAlchemy + pg8000 — `backend/`
 - **Database**: Supabase (PostgreSQL)
 - **Email**: Resend
-- **Deployment**: Railway (two separate services)
+- **Deployment**: Railway (two separate services with App Sleeping enabled; see `docs/deployment.md`)
 
 ## Config sync — always do this after editing event-config.json
 

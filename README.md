@@ -127,14 +127,14 @@ The application is built with a modern, high-performance tech stack designed for
 - **UI Library:** React 19
 - **Styling:** Tailwind CSS v4 with CSS custom properties
 - **Typography:** Playfair Display (headings) and Inter (body text) via Google Fonts
-- **Deployment:** Railway (Dockerized with standalone build output)
+- **Deployment:** Railway (Dockerized with standalone build output, App Sleeping enabled)
 
 ### Backend
 - **Framework:** FastAPI (Python 3.12)
 - **Data Validation:** Pydantic v2 for robust runtime type checking
 - **Database ORM:** SQLAlchemy 2.0
 - **Database Driver:** pg8000 (Pure-Python driver, avoiding native compilation dependencies)
-- **Deployment:** Railway (Dockerized with Uvicorn server)
+- **Deployment:** Railway (Dockerized with Uvicorn server, `NullPool` for Supabase Supavisor, App Sleeping enabled)
 
 ### Infrastructure & Services
 - **Database:** Supabase (Managed PostgreSQL)
@@ -218,7 +218,8 @@ Explore the detailed technical documentation files:
 - [Database Schema](docs/database-schema.md)
 - [Menu Configuration](docs/menu.md)
 - [Order Flow States](docs/order-flow-states.md)
-- [Production Deployment Runbook](docs/prod-deployment-PLAN.md)
+- [Production Deployment Guide](docs/deployment.md)
+- [Initial Production Bootstrap Plan](docs/prod-deployment-PLAN.md)
 
 ---
 
